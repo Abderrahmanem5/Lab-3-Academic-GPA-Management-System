@@ -2,6 +2,7 @@
 // models/GPA.php
 
 require_once __DIR__ . '/../config.php';
+require_once __DIR__ . '/Grade.php';
 
 class GPA {
     public static function recompute(int $studentId, int $semId): void {

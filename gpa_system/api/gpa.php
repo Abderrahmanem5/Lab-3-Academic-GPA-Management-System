@@ -35,8 +35,9 @@ if ($action === 'export') {
     exit;
 }
 
-header('Content-Type: application/json; charset=utf-8');
+// Auth check before any output headers
 requireRole('student');
+header('Content-Type: application/json; charset=utf-8');
 $studentId = (int)$_SESSION['user_id'];
 
 switch ($action) {

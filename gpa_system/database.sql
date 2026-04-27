@@ -78,7 +78,6 @@ CREATE TABLE gpa_records (
     FOREIGN KEY (semester_id) REFERENCES semesters(id)
 );
 
--- Default admin account (password: admin123)
+-- Default admin account: email=admin@university.edu  password=password (change after first login)
 INSERT INTO users (name, email, password, role) VALUES
 ('Administrator', 'admin@university.edu', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin');
--- Note: Default password is 'password' - change after first login
